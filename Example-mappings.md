@@ -1,5 +1,7 @@
 These are some useful mappings.
 
+## Log current line
+
 ## Plain log statements
 
 <details>
