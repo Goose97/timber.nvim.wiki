@@ -2,6 +2,20 @@ These are some useful mappings.
 
 ## Log current line
 
+<details>
+<summary>Show config</summary>
+
+```lua
+vim.keymap.set("n", "gll", function()
+  return require("timber.actions").insert_log({ position = "below", operator = true }) .. "_"
+end, {
+  desc = "[G]o [L]og: Insert below log statements the current line",
+  expr = true,
+})
+```
+
+</details>
+
 ## Plain log statements
 
 <details>
